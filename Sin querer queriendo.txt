@@ -1,0 +1,78 @@
+export default function SinQuererQueriendoHotel() {
+        <div className="max-w-6xl mx-auto text-center">
+          <h2 className="text-5xl font-bold text-yellow-400 mb-6">
+            Experience the Neighborhood
+          </h2>
+
+          <p className="text-gray-300 text-lg max-w-3xl mx-auto leading-relaxed mb-14">
+            Enjoy vintage aesthetics, nostalgic dining, warm lights, themed decor,
+            and unforgettable moments inspired by one of the most iconic TV worlds.
+          </p>
+
+          <div className="grid md:grid-cols-3 gap-8">
+            <div className="bg-[#163a31] p-8 rounded-[2rem] border border-yellow-600/20">
+              <div className="text-5xl mb-4">☕</div>
+              <h3 className="text-2xl font-bold mb-3 text-yellow-400">
+                Vintage Café
+              </h3>
+              <p className="text-gray-300">
+                Traditional hot chocolate, churros and nostalgic snacks.
+              </p>
+            </div>
+
+            <div className="bg-[#163a31] p-8 rounded-[2rem] border border-yellow-600/20">
+              <div className="text-5xl mb-4">🛎️</div>
+              <h3 className="text-2xl font-bold mb-3 text-yellow-400">
+                Premium Hospitality
+              </h3>
+              <p className="text-gray-300">
+                Elegant service with cozy neighborhood warmth.
+              </p>
+            </div>
+
+            <div className="bg-[#163a31] p-8 rounded-[2rem] border border-yellow-600/20">
+              <div className="text-5xl mb-4">📸</div>
+              <h3 className="text-2xl font-bold mb-3 text-yellow-400">
+                Instagram Spots
+              </h3>
+              <p className="text-gray-300">
+                Every corner is designed for unforgettable photos.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* CONTACT */}
+      <section className="py-24 px-6">
+        <div className="max-w-4xl mx-auto text-center bg-[#163a31] rounded-[3rem] p-12 border border-yellow-600/20 shadow-2xl">
+          <h2 className="text-5xl font-bold text-yellow-400 mb-6">
+            Book Your Nostalgic Escape
+          </h2>
+
+          <p className="text-gray-300 text-lg mb-10 leading-relaxed">
+            No matter if you're young or old, you'll always be welcome here.
+          </p>
+
+          <div className="flex flex-col md:flex-row gap-4">
+            <input
+              placeholder="Your Email"
+              className="flex-1 px-6 py-4 rounded-2xl bg-[#0f241f] border border-yellow-500/20 outline-none"
+            />
+
+            <button className="bg-yellow-500 hover:bg-yellow-400 transition text-black px-8 py-4 rounded-2xl font-bold">
+              Reserve Now
+            </button>
+          </div>
+        </div>
+      </section>
+
+      {/* FOOTER */}
+      <footer className="border-t border-yellow-500/10 py-10 text-center text-gray-400">
+        <p>
+          © 2026 Sin Querer Queriendo Hotel — Where memories stay with you.
+        </p>
+      </footer>
+    </div>
+  )
+}
